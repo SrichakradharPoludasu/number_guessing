@@ -1,0 +1,48 @@
+body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #1d2b64, #f8cdda);
+      color: #fff;
+      text-align: center;
+      padding: 2rem;
+    }
+    .container {
+      background-color: rgba(0,0,0,0.5);
+      border-radius: 12px;
+      padding: 2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    select, input[type="number"], button {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+    }
+    input[type="number"] {
+      width: 100px;
+    }
+    button {
+      background-color: #ff6b6b;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #ff4757;
+    }
+    .scoreboard {
+      margin-top: 20px;
+      padding: 10px;
+      background-color: #2f3542;
+      border-radius: 8px;
+    }
+    .result {
+      font-size: 1.2rem;
+      margin-top: 1rem;
+    }
+    .success {
+      color: #2ed573;
+    }
+    .error {
+      color: #ff6b6b;
+    }
